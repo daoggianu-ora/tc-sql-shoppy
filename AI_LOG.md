@@ -2,9 +2,9 @@
 
 Este registro no cuenta para la nota. Sirve para ver dónde vais solos y dónde os apoyáis. Si no habéis usado IA en una parte, dejad el nivel en 0: también es un dato útil.
 
-**Grupo:** (nombres)
+**Grupo individual:** Daniela
 
-**Herramientas usadas:** (ChatGPT, Claude, Gemini, Copilot, el asistente de BigQuery... o ninguna)
+**Herramientas usadas:** Gemini
 
 > El repositorio es público: no pongáis datos personales, IDs de proyecto ni contraseñas en los prompts que copiéis aquí.
 
@@ -19,6 +19,7 @@ Niveles: **0** sin IA · **1** consulta puntual, el trabajo es nuestro · **2** 
 | II · Esquema SQL | | | | |
 | II · Datos sintéticos y tests | | | | |
 | III · BigQuery | | | | |
+| IV · README.md |Daniela |2 |1|sí
 
 ## Registro de prompts
 
@@ -32,3 +33,12 @@ Copiad este bloque por cada prompt que haya influido en vuestro trabajo.
 - **Cambios:** qué modificasteis y por qué.
 - **Comprobación:** cómo verificasteis que funcionaba (un test de calidad, un cálculo a mano, el coste en BigQuery…).
 - **Decisión propia:** qué decidisteis vosotros.
+
+### README.md · Prompt 1
+
+- **Objetivo:** suporte en la organización de la estructura.
+- **Prompt:** ¿Cómo es la estructura standard de readme.md?
+- **Respuesta relevante:** borrador inicial con la descripción del proyecto, listado de carpetas y archivos del repositorio y los comandos básicos de entorno.
+- **Cambios:** redacté la base inicial de `README.md` y añadí lista de carpetas en el apartado de estructura del proyecto.
+- **Comprobación:** revisé el contenido en VS Code.
+- **Decisión propia:** decidí empezar con una estructura mínima para ir ampliándola progresivamente.
