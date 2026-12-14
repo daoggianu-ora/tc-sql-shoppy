@@ -14,7 +14,7 @@ Niveles: **0** sin IA · **1** consulta puntual, el trabajo es nuestro · **2** 
 
 | Parte | Quién la ha llevado | Nivel de IA (0-3) | Nº de prompts | ¿Lo podríais repetir sin IA? (sí / en parte / no) |
 |---|---|---|---|---|
-| I · Murder Mystery | | | | |
+| I · Murder Mystery |Daniela |3 | | |
 | II · Diseño del modelo | | | | |
 | II · Esquema SQL | | | | |
 | II · Datos sintéticos y tests | | | | |
@@ -81,14 +81,24 @@ Copiad este bloque por cada prompt que haya influido en vuestro trabajo.
 
 ### I · Murder Mystery  · Prompt 5
 
-- **Objetivo:** PASO 5
+- **Objetivo:** PASO 4
 - **Prompt:** Planteamos juntos la consulta.
-- **Respuesta relevante:** Mantener consulta clara y fácil de depurar, podemos dividirlo en dos consultas cortas.
+- **Respuesta relevante:** estructura consulta
 - **Cambios:** -.
-- **Comprobación:** Checkear datos en modelo_murder_myster.png
+- **Comprobación:** -
 - **Decisión propia:** -.
 
 ### I · Murder Mystery  · Prompt 5
+
+- **Objetivo:** PASO 5
+- **Prompt:** Planteamos juntos la consulta.
+- **Respuesta relevante:** estructura consulta
+- **Cambios:** -.
+- **Comprobación:** -
+- **Decisión propia:** -.
+
+
+### I · Murder Mystery  · Prompt 7
 
 - **Objetivo:** PASO 6
 - **Prompt:** Planteamos juntos la consulta.
