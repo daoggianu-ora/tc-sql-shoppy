@@ -42,3 +42,57 @@ Copiad este bloque por cada prompt que haya influido en vuestro trabajo.
 - **Cambios:** redacté la base inicial de `README.md` y añadí lista de carpetas en el apartado de estructura del proyecto.
 - **Comprobación:** revisé el contenido en VS Code.
 - **Decisión propia:** decidí empezar con una estructura mínima para ir ampliándola progresivamente.
+
+### I · Murder Mystery  · Prompt 1
+
+- **Objetivo:** focus sobre temario 
+- **Prompt:** Repasemos que conocimientos necesito para desarrollar este reto
+- **Respuesta relevante:** listado de planteo que necesitas para resolver y documentar bien la investigación de este notebook.
+- **Cambios:** -.
+- **Comprobación:** -.
+- **Decisión propia:** -.
+
+### I · Murder Mystery  · Prompt 2
+
+- **Objetivo:** desarrollar el paso 1
+- **Prompt:** Planteamos juntos la consulta inicial - paso 1
+- **Respuesta relevante:** tres datos clave del enunciado y propuesta de consulta.
+- **Cambios:** -.
+- **Comprobación:** Checkear datos en modelo_murder_myster.png
+- **Decisión propia:** -.
+
+### I · Murder Mystery  · Prompt 3
+
+- **Objetivo:** desarrollar el paso 2
+- **Prompt:** Planteamos juntos la consulta paso 2
+- **Respuesta relevante:** Mantener consulta clara y fácil de depurar, podemos dividirlo en dos consultas cortas.
+- **Cambios:** -.
+- **Comprobación:** Checkear datos en modelo_murder_myster.png
+- **Decisión propia:** -.
+
+### I · Murder Mystery  · Prompt 4
+
+- **Objetivo:** desarrollar el paso 3
+- **Prompt:** Planteamos juntos la consulta.
+- **Respuesta relevante:** crear una unica query que cruce todos los datos.
+- **Cambios:** -.
+- **Comprobación:** -
+- **Decisión propia:** -
+
+### I · Murder Mystery  · Prompt 5
+
+- **Objetivo:** PASO 5
+- **Prompt:** Planteamos juntos la consulta.
+- **Respuesta relevante:** Mantener consulta clara y fácil de depurar, podemos dividirlo en dos consultas cortas.
+- **Cambios:** -.
+- **Comprobación:** Checkear datos en modelo_murder_myster.png
+- **Decisión propia:** -.
+
+### I · Murder Mystery  · Prompt 5
+
+- **Objetivo:** PASO 6
+- **Prompt:** Planteamos juntos la consulta.
+- **Respuesta relevante:** resolver con una consulta agrupando(GROUP BY) y filtrando (HAVING COUNT(*)=3) junto con los otros filtros necesarios.
+- **Cambios:** -.
+- **Comprobación:** -
+- **Decisión propia:** -.
